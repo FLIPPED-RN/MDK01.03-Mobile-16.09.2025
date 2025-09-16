@@ -79,7 +79,7 @@ private fun Statistics(){
             IconWithText(iconResId = R.drawable.ic_share, text = "206")
             IconWithText(iconResId = R.drawable.ic_comment, text = "11")
             IconWithText(iconResId = R.drawable.ic_like, text = "491")
-            //lalala
+            //lalalafefe
         }
     }
 }
